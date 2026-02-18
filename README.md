@@ -2,7 +2,7 @@
 
 Forge is a documentation-first, cloud-agnostic distributed file-conversion platform.
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Issues](https://img.shields.io/github/issues/OWNER/REPO.svg)](https://github.com/OWNER/REPO/issues) [![CI](https://img.shields.io/badge/ci-pending-lightgrey.svg)](https://github.com/OWNER/REPO/actions)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Issues](https://img.shields.io/github/issues/Ela-El-maker/Forge-koodle.svg)](https://github.com/Ela-El-maker/Forge-koodle/issues) [![CI](https://img.shields.io/badge/ci-pending-lightgrey.svg)](https://github.com/Ela-El-maker/Forge-koodle/REPO/actions)
 
 Forge defines product architecture, engineering standards, SDLC controls, operational posture, and governance prior to implementation code. The repository is intended to be the authoritative source for design decisions, runbooks, and developer guidance for teams building and operating Forge.
 
