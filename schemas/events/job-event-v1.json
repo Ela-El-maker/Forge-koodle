@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "forge.schemas.events.job-event.v1",
+  "title": "Job Event V1",
+  "type": "object",
+  "required": ["eventId", "eventType", "jobId", "occurredAt"],
+  "properties": {
+    "eventId": { "type": "string" },
+    "eventType": { "type": "string" },
+    "jobId": { "type": "string" },
+    "occurredAt": { "type": "string", "format": "date-time" },
+    "payloadVersion": { "type": "string" }
+  },
+  "additionalProperties": true
+}

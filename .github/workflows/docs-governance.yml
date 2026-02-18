@@ -1,0 +1,12 @@
+name: docs-governance
+
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  docs-governance:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder
+        run: echo "CI governance workflow scaffold for Forge documentation-first phase."

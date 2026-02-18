@@ -1,0 +1,6 @@
+* @forge-maintainers
+/docs/ @forge-architecture
+/rfcs/ @forge-architecture
+/openapi/ @forge-api
+/schemas/ @forge-api
+/infra/ @forge-infra

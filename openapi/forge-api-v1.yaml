@@ -1,0 +1,60 @@
+openapi: 3.1.0
+info:
+  title: Forge API
+  version: 1.0.0
+  description: >
+    Documentation-first contract skeleton for Forge public APIs.
+servers:
+  - url: https://api.forge.example.com
+paths:
+  /v1/jobs:
+    post:
+      summary: Submit a conversion job
+      operationId: createJob
+      responses:
+        '202':
+          description: Accepted
+  /v1/jobs/{jobId}:
+    get:
+      summary: Get job status
+      operationId: getJob
+      parameters:
+        - name: jobId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Job status response
+  /v1/jobs/{jobId}/artifacts:
+    get:
+      summary: List output artifacts
+      operationId: listArtifacts
+      parameters:
+        - name: jobId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Artifact list response
+components:
+  securitySchemes:
+    ApiKeyAuth:
+      type: apiKey
+      in: header
+      name: X-API-Key
+  schemas:
+    Job:
+      type: object
+      additionalProperties: false
+      properties:
+        id:
+          type: string
+        state:
+          type: string
+        createdAt:
+          type: string
+          format: date-time
