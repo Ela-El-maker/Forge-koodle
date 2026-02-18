@@ -59,8 +59,3 @@ Forge defines product architecture, engineering standards, SDLC controls, operat
 
 ---
 
-If you'd like, I can also:
-
-- add GitHub issue/PR templates, or
-- create a default `.github/workflows/ci.yml` CI stub, or
-- switch the license to Apache-2.0.
